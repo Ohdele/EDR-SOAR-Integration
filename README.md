@@ -1,4 +1,4 @@
-# Splunk SOC 3.0 — SOAR/EDR Integration
+# EDR-SOAR-Integration (SOC 3.0)
 
 ## Objective
 Build an end-to-end SOC automation workflow to detect password-recovery tool activity, generate Slack and email alerts, obtain analyst approval, automatically isolate the affected endpoint, and verify the isolation status and network containment.
@@ -141,10 +141,11 @@ Created and connected the correct LimaCharlie REST API credential with the `*.li
 The workflow demonstrated how a SOC can reduce response time to endpoint threats by connecting EDR detection, SOC alerting, analyst approval, automated endpoint containment, isolation verification, and network recovery validation into a single response process. The lab achieved automated endpoint isolation in less than 1 minute from detection, reducing the time an analyst would otherwise spend manually coordinating containment and verification.
 
 
+
 ---
 
 
-# SPLUNK SOC 2.0 - SOC AUTOMATION WITH AI
+# SOC AUTOMATION WITH AI (SOC 2.0)
 
 
 ## Objective
@@ -300,7 +301,9 @@ The n8n Slack integration initially failed because the Docker container could no
 Automated the movement of a detected security alert from SIEM detection through threat-intelligence enrichment and Tier 1 analysis to analyst notification, reducing manual alert-handling steps.
 
 
+
 ---
+
 
 
 # SPLUNK SOC 1.0
